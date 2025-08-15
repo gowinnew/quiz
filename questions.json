@@ -1,0 +1,704 @@
+
+[
+  {
+    "id": 1,
+    "question": "Which best describes innovative pedagogy?",
+    "choices": ["Novel tech tools only", "Student-centered, evidence-informed methods that improve learning", "Teacher talk with more slides", "More homework volume"],
+    "correct_index": 1,
+    "topic": "Foundations"
+  },
+  {
+    "id": 2,
+    "question": "The flipped classroom primarily shifts which activity to homework?",
+    "choices": ["Summative assessments", "Initial content exposure (lectures/videos)", "Group projects", "Laboratory practice"],
+    "correct_index": 1,
+    "topic": "Flipped Classroom"
+  },
+  {
+    "id": 3,
+    "question": "Project-Based Learning (PBL) emphasizes:",
+    "choices": ["Isolated skill drills", "Real-world products over extended inquiry", "Memorization of facts", "Teacher-led demonstrations"],
+    "correct_index": 1,
+    "topic": "PBL"
+  },
+  {
+    "id": 4,
+    "question": "Which model evaluates technology integration depth?",
+    "choices": ["ADDIE", "SAMR", "PDCA", "Kirkpatrick"],
+    
+    "correct_index": 1,
+    "topic": "SAMR"
+  },
+  {
+    "id": 5,
+    "question": "TPACK combines content, pedagogy, and:",
+    "choices": ["Testing", "Technology", "Teamwork", "Time-on-task"],
+    "correct_index": 1,
+    "topic": "TPACK"
+  },
+  {
+    "id": 6,
+    "question": "Formative assessment is primarily used to:",
+    "choices": ["Rank students", "Certify completion", "Inform ongoing instruction", "Punish late work"],
+    "correct_index": 2,
+    "topic": "Assessment"
+  },
+  {
+    "id": 7,
+    "question": "A key feature of blended learning is:",
+    "choices": ["Only online learning", "Only face-to-face lectures", "Purposeful mix of online and in-person modes", "Unstructured self-study"],
+    "correct_index": 2,
+    "topic": "Blended Learning"
+  },
+  {
+    "id": 8,
+    "question": "In Problem-Based Learning, students first encounter:",
+    "choices": ["A graded exam", "A worked example", "An ill-structured problem", "A lecture summary"],
+    "correct_index": 2,
+    "topic": "PBL (Problem-Based)"
+  },
+  {
+    "id": 9,
+    "question": "Which encourages retrieval practice?",
+    "choices": ["Rereading notes", "Highlighting text", "Low-stakes quizzes over time", "Watching videos at 2x speed"],
+    "correct_index": 2,
+    "topic": "Learning Science"
+  },
+  {
+    "id": 10,
+    "question": "Universal Design for Learning (UDL) promotes:",
+    "choices": ["One-size-fits-all tasks", "Multiple means of engagement, representation, and action/expression", "Strict lecture pacing", "Removal of all assessments"],
+    "correct_index": 1,
+    "topic": "UDL"
+  },
+  {
+    "id": 11,
+    "question": "Backward design begins with:",
+    "choices": ["Selecting textbooks", "Planning activities", "Identifying desired learning outcomes", "Designing lectures"],
+    "correct_index": 2,
+    "topic": "Curriculum Design"
+  },
+  {
+    "id": 12,
+    "question": "Which best defines microlearning?",
+    "choices": ["Large projects", "Short, focused learning units targeting specific objectives", "Unplanned discussions", "Cramming before exams"],
+    "correct_index": 1,
+    "topic": "Microlearning"
+  },
+  {
+    "id": 13,
+    "question": "Think-Pair-Share primarily enhances:",
+    "choices": ["Teacher talk time", "Student participation and processing", "Homework length", "Classroom silence"],
+    "correct_index": 1,
+    "topic": "Active Learning"
+  },
+  {
+    "id": 14,
+    "question": "Gamification in learning refers to:",
+    "choices": ["Playing commercial games only", "Applying game elements to non-game contexts", "Esports tournaments", "Removing assessments"],
+    "correct_index": 1,
+    "topic": "Gamification"
+  },
+  {
+    "id": 15,
+    "question": "Mastery learning requires students to:",
+    "choices": ["Advance on schedule regardless of understanding", "Demonstrate proficiency before progressing", "Compete for ranks", "Avoid feedback"],
+    "correct_index": 1,
+    "topic": "Mastery Learning"
+  },
+  {
+    "id": 16,
+    "question": "Which strategy helps manage cognitive load?",
+    "choices": ["Split attention", "Extraneous graphics", "Chunking and signaling", "Random multitasking"],
+    "correct_index": 2,
+    "topic": "Cognitive Load"
+  },
+  {
+    "id": 17,
+    "question": "Spaced practice is most effective when:",
+    "choices": ["Massed in one long session", "Distributed over time with review", "Done only before exams", "Skipped for easy topics"],
+    "correct_index": 1,
+    "topic": "Learning Science"
+  },
+  {
+    "id": 18,
+    "question": "Inquiry-Based Learning typically starts with:",
+    "choices": ["Teacher monologue", "Student questions/hypotheses", "Final exam", "Detention"],
+    "correct_index": 1,
+    "topic": "IBL"
+  },
+  {
+    "id": 19,
+    "question": "Design thinking in education emphasizes:",
+    "choices": ["Rigid steps only", "Empathy, ideation, prototyping, testing", "Only digital tools", "Final grades first"],
+    "correct_index": 1,
+    "topic": "Design Thinking"
+  },
+  {
+    "id": 20,
+    "question": "Authentic assessment focuses on:",
+    "choices": ["Contrived tasks", "Real-world application of skills", "Only multiple-choice tests", "Attendance logs"],
+    "correct_index": 1,
+    "topic": "Assessment"
+  },
+  {
+    "id": 21,
+    "question": "Peer instruction popularized by Mazur relies on:",
+    "choices": ["Silent note-taking", "Concept questions and peer discussion", "Lengthy lectures", "Individual essays only"],
+    "correct_index": 1,
+    "topic": "Active Learning"
+  },
+  {
+    "id": 22,
+    "question": "Which best supports differentiated instruction?",
+    "choices": ["Single task for all", "Flexible grouping and varied pathways", "Fixed pacing", "Uniform grading only"],
+    "correct_index": 1,
+    "topic": "Differentiation"
+  },
+  {
+    "id": 23,
+    "question": "Learning analytics can help teachers to:",
+    "choices": ["Replace pedagogy", "Track patterns and inform interventions", "Grade essays automatically always", "Ban group work"],
+    "correct_index": 1,
+    "topic": "Learning Analytics"
+  },
+  {
+    "id": 24,
+    "question": "Which is a hallmark of competency-based education?",
+    "choices": ["Seat time", "Age-based grade levels", "Progress by demonstrated competence", "Fixed semester length"],
+    "correct_index": 2,
+    "topic": "CBE"
+  },
+  {
+    "id": 25,
+    "question": "Metacognition involves students:",
+    "choices": ["Ignoring strategies", "Thinking about their thinking and regulating learning", "Copying peers", "Only memorizing"],
+    "correct_index": 1,
+    "topic": "Learning Science"
+  },
+  {
+    "id": 26,
+    "question": "Retrieval practice works best when:",
+    "choices": ["Answers are looked up immediately", "Effortful recall is required", "Hints are always shown", "No feedback is given"],
+    "correct_index": 1,
+    "topic": "Learning Science"
+  },
+  {
+    "id": 27,
+    "question": "Socratic questioning aims to:",
+    "choices": ["Provide quick answers", "Probe reasoning and uncover assumptions", "Assign more homework", "Speed through slides"],
+    "correct_index": 1,
+    "topic": "Questioning"
+  },
+  {
+    "id": 28,
+    "question": "Which best exemplifies experiential learning?",
+    "choices": ["Listening to a lecture", "Fieldwork with reflection cycles", "Memorizing terms", "Watching a demo only"],
+    "correct_index": 1,
+    "topic": "Experiential Learning"
+  },
+  {
+    "id": 29,
+    "question": "A rubric improves assessment by:",
+    "choices": ["Hiding criteria", "Clarifying performance levels and expectations", "Eliminating feedback", "Random grading"],
+    "correct_index": 1,
+    "topic": "Assessment"
+  },
+  {
+    "id": 30,
+    "question": "Which approach fosters collaboration skills?",
+    "choices": ["Solo timed tests", "Jigsaw method", "Silent reading", "Pop quizzes only"],
+    "correct_index": 1,
+    "topic": "Collaborative Learning"
+  },
+  {
+    "id": 31,
+    "question": "In the SAMR model, 'Redefinition' means:",
+    "choices": ["Digital substitution", "Minor enhancement", "Creating new tasks previously inconceivable", "Removing tech"],
+    "correct_index": 2,
+    "topic": "SAMR"
+  },
+  {
+    "id": 32,
+    "question": "Which best characterizes a makerspace?",
+    "choices": ["Passive seating", "Hands-on creation with tools/materials", "Lecture hall", "Test center"],
+    "correct_index": 1,
+    "topic": "Maker Education"
+  },
+  {
+    "id": 33,
+    "question": "AI tutors are most innovative when they:",
+    "choices": ["Replace teachers fully", "Provide adaptive feedback and personalization", "Only grade attendance", "Block collaboration"],
+    "correct_index": 1,
+    "topic": "AI in Education"
+  },
+  {
+    "id": 34,
+    "question": "Social constructivism emphasizes learning through:",
+    "choices": ["Isolation", "Transmission", "Social interaction and meaning-making", "Only tests"],
+    "correct_index": 2,
+    "topic": "Learning Theory"
+  },
+  {
+    "id": 35,
+    "question": "Which promotes academic integrity in digital tasks?",
+    "choices": ["Unclear prompts", "Open rubrics and process checkpoints", "One final grade only", "No references"],
+    "correct_index": 1,
+    "topic": "Digital Pedagogy"
+  },
+  {
+    "id": 36,
+    "question": "AR/VR can best support learning when:",
+    "choices": ["Used without objectives", "Aligned with outcomes and debriefed", "Applied to every lesson", "Replaces practice"],
+    "correct_index": 1,
+    "topic": "XR in Education"
+  },
+  {
+    "id": 37,
+    "question": "Which feedback attribute drives improvement?",
+    "choices": ["Late and vague", "Timely, specific, actionable", "Only numerical", "Public shaming"],
+    "correct_index": 1,
+    "topic": "Feedback"
+  },
+  {
+    "id": 38,
+    "question": "Flipped classroom class-time is best used for:",
+    "choices": ["Listening to lectures", "Active problem-solving and coaching", "Quiet reading", "Announcements"],
+    "correct_index": 1,
+    "topic": "Flipped Classroom"
+  },
+  {
+    "id": 39,
+    "question": "Which supports accessibility online?",
+    "choices": ["Images without alt text", "Auto-playing audio", "Captions and transcripts", "Low contrast text"],
+    "correct_index": 2,
+    "topic": "Accessibility"
+  },
+  {
+    "id": 40,
+    "question": "Interleaving practice involves:",
+    "choices": ["Blocking one type only", "Mixing related topics strategically", "Random unrelated tasks", "No spacing"],
+    "correct_index": 1,
+    "topic": "Learning Science"
+  },
+  {
+    "id": 41,
+    "question": "A key advantage of OER is:",
+    "choices": ["High cost", "Closed licenses", "Free to use/adapt with proper attribution", "No quality control ever"],
+    "correct_index": 2,
+    "topic": "OER"
+  },
+  {
+    "id": 42,
+    "question": "Which strategy aligns with 'assessment for learning'?",
+    "choices": ["Only final exam", "Exit tickets with adjustments", "Mystery grading", "Surprise tests only"],
+    "correct_index": 1,
+    "topic": "Assessment"
+  },
+  {
+    "id": 43,
+    "question": "A learning objective should be:",
+    "choices": ["Vague and broad", "Observable and measurable", "Hidden from students", "About teacher actions"],
+    "correct_index": 1,
+    "topic": "Objectives"
+  },
+  {
+    "id": 44,
+    "question": "Which digital tool best supports interactive content creation?",
+    "choices": ["H5P", "Plain text editor", "Calculator", "Clipboard"],
+    "correct_index": 0,
+    "topic": "Digital Tools"
+  },
+  {
+    "id": 45,
+    "question": "Service-learning combines:",
+    "choices": ["Only exams", "Community service with academic goals and reflection", "Sports only", "Attendance"],
+    "correct_index": 1,
+    "topic": "Experiential Learning"
+  },
+  {
+    "id": 46,
+    "question": "Which fosters student agency?",
+    "choices": ["No choice", "Choice of topics/paths within clear outcomes", "Teacher decides all", "Hidden criteria"],
+    "correct_index": 1,
+    "topic": "Learner Agency"
+  },
+  {
+    "id": 47,
+    "question": "Affective engagement can be increased by:",
+    "choices": ["No relevance", "Connecting tasks to learners' contexts/interests", "More rules", "Silence"],
+    "correct_index": 1,
+    "topic": "Engagement"
+  },
+  {
+    "id": 48,
+    "question": "Screencasts in flipped learning should be:",
+    "choices": ["Long and unedited", "Short, focused, with captions", "Without structure", "Rarely accessible"],
+    "correct_index": 1,
+    "topic": "Flipped Classroom"
+  },
+  {
+    "id": 49,
+    "question": "Which best reflects constructive alignment?",
+    "choices": ["Outcomes, teaching, and assessment aligned", "Random activities", "Teacher convenience", "Textbook-driven only"],
+    "correct_index": 0,
+    "topic": "Curriculum Design"
+  },
+  {
+    "id": 50,
+    "question": "Synchronous online learning is:",
+    "choices": ["Anytime self-paced", "Real-time interaction", "Print-only", "Offline-only"],
+    "correct_index": 1,
+    "topic": "Online Learning"
+  },
+  {
+    "id": 51,
+    "question": "Which is a hallmark of Universal Design for Learning?",
+    "choices": ["Single assessment mode", "Multiple representation options", "One reading level", "No supports"],
+    "correct_index": 1,
+    "topic": "UDL"
+  },
+  {
+    "id": 52,
+    "question": "Jigsaw technique requires each student to:",
+    "choices": ["Work alone", "Master and teach one segment to peers", "Listen only", "Grade others"],
+    "correct_index": 1,
+    "topic": "Collaborative Learning"
+  },
+  {
+    "id": 53,
+    "question": "Choice boards primarily support:",
+    "choices": ["Uniform tasks", "Learner autonomy and differentiation", "More lectures", "Standardized pacing only"],
+    "correct_index": 1,
+    "topic": "Differentiation"
+  },
+  {
+    "id": 54,
+    "question": "A core element of Self-Determination Theory is:",
+    "choices": ["Punishment", "Autonomy, competence, relatedness", "Competition only", "Grades-only motivation"],
+    "correct_index": 1,
+    "topic": "Motivation"
+  },
+  {
+    "id": 55,
+    "question": "Learning portfolios primarily show:",
+    "choices": ["Single test scores", "Growth over time with artifacts and reflection", "Attendance only", "Group grades"],
+    "correct_index": 1,
+    "topic": "Assessment"
+  },
+  {
+    "id": 56,
+    "question": "Culturally responsive teaching includes:",
+    "choices": ["Ignoring backgrounds", "Integrating students' cultures into learning", "Standard scripts only", "Removing discussion"],
+    "correct_index": 1,
+    "topic": "Equity"
+  },
+  {
+    "id": 57,
+    "question": "A key principle of cognitive apprenticeship is:",
+    "choices": ["No modeling", "Modeling, coaching, scaffolding, fading", "Immediate independence", "No feedback"],
+    "correct_index": 1,
+    "topic": "Instructional Strategies"
+  },
+  {
+    "id": 58,
+    "question": "Clicker questions are most effective when:",
+    "choices": ["Used for attendance", "Target misconceptions and prompt discussion", "Always easy", "Ungraded and unseen"],
+    "correct_index": 1,
+    "topic": "Active Learning"
+  },
+  {
+    "id": 59,
+    "question": "Which aligns with the 'Augmentation' level of SAMR?",
+    "choices": ["Typing for handwriting", "Docs with comments and hyperlinks", "VR simulation", "No tech"],
+    "correct_index": 1,
+    "topic": "SAMR"
+  },
+  {
+    "id": 60,
+    "question": "Screencast length best practice for microlearning:",
+    "choices": ["20–30 minutes", "10–15 minutes", "3–7 minutes", "No limit"],
+    "correct_index": 2,
+    "topic": "Microlearning"
+  },
+  {
+    "id": 61,
+    "question": "Which best supports higher-order thinking?",
+    "choices": ["Recall-only tasks", "Analyzing and creating with real data", "Copying notes", "Definition matching"],
+    "correct_index": 1,
+    "topic": "Bloom’s Taxonomy"
+  },
+  {
+    "id": 62,
+    "question": "Exit tickets are primarily for:",
+    "choices": ["Decor", "Quick formative insights at lesson end", "Summative grading", "Attendance"],
+    "correct_index": 1,
+    "topic": "Assessment"
+  },
+  {
+    "id": 63,
+    "question": "Which promotes productive group work?",
+    "choices": ["No roles", "Clear roles, norms, and interdependence", "Random tasks", "Solo grading"],
+    "correct_index": 1,
+    "topic": "Collaboration"
+  },
+  {
+    "id": 64,
+    "question": "Learning outcomes should focus on:",
+    "choices": ["What teachers cover", "What learners will be able to do", "Textbook chapters", "Room layout"],
+    "correct_index": 1,
+    "topic": "Outcomes"
+  },
+  {
+    "id": 65,
+    "question": "Which is an element of H5P interactivity?",
+    "choices": ["Static PDFs only", "Interactive videos/quizzes", "Chalkboard only", "Printed worksheets"],
+    "correct_index": 1,
+    "topic": "EdTech Tools"
+  },
+  {
+    "id": 66,
+    "question": "Cognitive load is reduced by:",
+    "choices": ["Decorative noise", "Signaling key information", "Irrelevant animation", "Split attention"],
+    "correct_index": 1,
+    "topic": "Cognitive Load"
+  },
+  {
+    "id": 67,
+    "question": "The 'fading' stage in scaffolding means:",
+    "choices": ["Increasing support", "Gradually removing support as competence grows", "Stopping feedback", "Changing topics"],
+    "correct_index": 1,
+    "topic": "Scaffolding"
+  },
+  {
+    "id": 68,
+    "question": "Which best exemplifies authentic audience?",
+    "choices": ["Only teacher reads", "Public blog or community presentation", "Private draft", "Closed test"],
+    "correct_index": 1,
+    "topic": "Authentic Learning"
+  },
+  {
+    "id": 69,
+    "question": "Choice of modality (text/audio/video) in UDL addresses:",
+    "choices": ["Engagement only", "Representation", "Action/Expression", "Assessment"],
+    "correct_index": 1,
+    "topic": "UDL"
+  },
+  {
+    "id": 70,
+    "question": "In competency-based grading, a '3' on a 1–4 scale usually means:",
+    "choices": ["Beginning", "Approaching", "Proficient", "Advanced"],
+    "correct_index": 2,
+    "topic": "CBE"
+  },
+  {
+    "id": 71,
+    "question": "Which is a risk of overusing badges and points?",
+    "choices": ["Balanced motivation", "Overjustification and extrinsic focus", "Deep learning", "Better transfer"],
+    "correct_index": 1,
+    "topic": "Gamification"
+  },
+  {
+    "id": 72,
+    "question": "A clear success criterion is primarily for:",
+    "choices": ["Teacher secrecy", "Helping students self-assess", "Parent reporting only", "Admin audits"],
+    "correct_index": 1,
+    "topic": "Assessment"
+  },
+  {
+    "id": 73,
+    "question": "Learning stations are useful for:",
+    "choices": ["Monolithic pacing", "Differentiation and choice", "Silent tests", "Announcements"],
+    "correct_index": 1,
+    "topic": "Differentiation"
+  },
+  {
+    "id": 74,
+    "question": "Which practice best supports transfer?",
+    "choices": ["Context-bound drills only", "Varied examples and reflection", "Single example", "rote copying"],
+    "correct_index": 1,
+    "topic": "Learning Science"
+  },
+  {
+    "id": 75,
+    "question": "A key step in UbD Stage 2 is designing:",
+    "choices": ["Content lists", "Evidence and assessments for desired results", "Seating charts", "Tech policies"],
+    "correct_index": 1,
+    "topic": "Backward Design"
+  },
+  {
+    "id": 76,
+    "question": "Which strategy surfaces misconceptions early?",
+    "choices": ["End-of-term exam", "Diagnostic pre-assessment", "Attendance", "Homework check only"],
+    "correct_index": 1,
+    "topic": "Assessment"
+  },
+  {
+    "id": 77,
+    "question": "Peer review is most effective when:",
+    "choices": ["No criteria", "Clear rubrics and training are provided", "Anonymous only", "Graded harshly"],
+    "correct_index": 1,
+    "topic": "Feedback"
+  },
+  {
+    "id": 78,
+    "question": "Which tool supports spaced repetition?",
+    "choices": ["Flashcards with scheduling (e.g., Anki)", "Static PDF", "Whiteboard", "Timer only"],
+    "correct_index": 0,
+    "topic": "Learning Science"
+  },
+  {
+    "id": 79,
+    "question": "In blended learning, 'station rotation' means:",
+    "choices": ["Teacher rotates rooms", "Students rotate among online, small-group, and independent stations", "No movement", "Random seating"],
+    "correct_index": 1,
+    "topic": "Blended Models"
+  },
+  {
+    "id": 80,
+    "question": "Which principle best guides multimedia lesson design?",
+    "choices": ["Add as much as possible", "Coherence—remove extraneous content", "Long narration", "Auto-play music"],
+    "correct_index": 1,
+    "topic": "Multimedia Learning"
+  },
+  {
+    "id": 81,
+    "question": "Learning contracts primarily foster:",
+    "choices": ["Compliance", "Learner ownership and accountability", "Guessing", "Silence"],
+    "correct_index": 1,
+    "topic": "Agency"
+  },
+  {
+    "id": 82,
+    "question": "Which is characteristic of adaptive learning systems?",
+    "choices": ["Fixed sequence", "Dynamic pathways based on performance", "Single attempt", "Paper-only"],
+    "correct_index": 1,
+    "topic": "Adaptive Learning"
+  },
+  {
+    "id": 83,
+    "question": "A formative 'traffic light' check asks students to:",
+    "choices": ["Submit essays", "Signal green/yellow/red understanding", "Take a test", "Change seats"],
+    "correct_index": 1,
+    "topic": "Checks for Understanding"
+  },
+  {
+    "id": 84,
+    "question": "Which fosters productive struggle?",
+    "choices": ["Immediate answers", "Challenging tasks with support", "Busywork", "Over-scaffolding"],
+    "correct_index": 1,
+    "topic": "Learning Science"
+  },
+  {
+    "id": 85,
+    "question": "MOOCs are most effective when they include:",
+    "choices": ["No interaction", "Community forums and clear pacing", "Hidden resources", "Single long video"],
+    "correct_index": 1,
+    "topic": "Online Learning"
+  },
+  {
+    "id": 86,
+    "question": "A key benefit of case-based teaching is:",
+    "choices": ["Abstract only", "Contextual application and decision-making", "Memorization", "Less engagement"],
+    "correct_index": 1,
+    "topic": "Case Method"
+  },
+  {
+    "id": 87,
+    "question": "Screencast interactivity can be added with:",
+    "choices": ["Static MP4", "Embedded questions and branches", "Plain text", "Audio only"],
+    "correct_index": 1,
+    "topic": "Interactive Video"
+  },
+  {
+    "id": 88,
+    "question": "Learning journals primarily support:",
+    "choices": ["Surface learning", "Reflection and metacognition", "Competition", "Grades only"],
+    "correct_index": 1,
+    "topic": "Reflection"
+  },
+  {
+    "id": 89,
+    "question": "Which promotes equitable participation in discussions?",
+    "choices": ["Volunteers only", "Random cold-calling with think time", "Same few speakers", "No wait time"],
+    "correct_index": 1,
+    "topic": "Discussion Strategies"
+  },
+  {
+    "id": 90,
+    "question": "A central aim of digital citizenship education is:",
+    "choices": ["Unlimited sharing", "Safe, ethical, and responsible technology use", "Blocking collaboration", "Hiding sources"],
+    "correct_index": 1,
+    "topic": "Digital Citizenship"
+  },
+  {
+    "id": 91,
+    "question": "Which best supports transfer in PBL assessment?",
+    "choices": ["Recall quiz only", "Performance tasks with real constraints", "Attendance marks", "True/false test"],
+    "correct_index": 1,
+    "topic": "Assessment"
+  },
+  {
+    "id": 92,
+    "question": "A 'minute paper' asks students to write about:",
+    "choices": ["Lunch plans", "The most important takeaway or question", "Grades", "Class rules"],
+    "correct_index": 1,
+    "topic": "Formative Assessment"
+  },
+  {
+    "id": 93,
+    "question": "In Universal Design for Learning, offering speech-to-text supports:",
+    "choices": ["Engagement", "Action and expression", "Representation", "Summative grading"],
+    "correct_index": 1,
+    "topic": "UDL"
+  },
+  {
+    "id": 94,
+    "question": "Learning by teaching (protégé effect) suggests students learn better when they:",
+    "choices": ["Study alone", "Prepare to teach others", "Avoid peers", "Just reread"],
+    "correct_index": 1,
+    "topic": "Learning Science"
+  },
+  {
+    "id": 95,
+    "question": "Which is most aligned with mastery-based retakes?",
+    "choices": ["One-and-done tests", "Allow revisions after targeted practice", "Random extra credit", "No feedback"],
+    "correct_index": 1,
+    "topic": "Mastery Learning"
+  },
+  {
+    "id": 96,
+    "question": "An effective driving question in PBL is:",
+    "choices": ["Yes/no answerable", "Open, standards-aligned, authentic", "Off-topic", "About class rules"],
+    "correct_index": 1,
+    "topic": "PBL"
+  },
+  {
+    "id": 97,
+    "question": "Learner personas help teachers to:",
+    "choices": ["Stereotype individuals", "Design for common needs and contexts", "Ignore diversity", "Fix ability levels"],
+    "correct_index": 1,
+    "topic": "Design"
+  },
+  {
+    "id": 98,
+    "question": "A classroom norm that supports innovation is:",
+    "choices": ["Fear of mistakes", "Psychological safety for experimentation", "Only right answers", "Silence"],
+    "correct_index": 1,
+    "topic": "Culture"
+  },
+  {
+    "id": 99,
+    "question": "Which is a key check in blended course quality?",
+    "choices": ["Random links", "Clear navigation and workload balance", "No schedule", "Invisible deadlines"],
+    "correct_index": 1,
+    "topic": "Blended Learning"
+  },
+  {
+    "id": 100,
+    "question": "The primary purpose of innovative pedagogy is to:",
+    "choices": ["Use flashy tools", "Improve learning outcomes and equity with purposeful methods", "Reduce planning time", "Increase grades only"],
+    "correct_index": 1,
+    "topic": "Foundations"
+  }
+]
